@@ -38,5 +38,5 @@ java HelloWorld
 ## 👨‍🏫 Instrutores
 - **Gabriel Vian**
 - **Lucas Wasilewski**
-- **Kaua**
+- **Kaua Prado**
 
