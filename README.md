@@ -40,6 +40,3 @@ java HelloWorld
 - **Lucas Wasilewski**
 - **Kaua**
 
----
-
-💡 Sinta-se à vontade para abrir *issues* e *pull requests* com dúvidas, correções ou melhorias.
