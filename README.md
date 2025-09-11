@@ -30,8 +30,7 @@ cd Oficina-Java-POO
 ## ▶️ Executando exemplos pelo terminal
 Compile e execute a partir da pasta que contém o arquivo `.java`:
 ```bash
-javac HelloWorld.java
-java HelloWorld
+java HelloWorld.java 
 ```
 > Use o nome da classe correta no lugar de `HelloWorld`.
 
