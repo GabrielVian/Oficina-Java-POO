@@ -1,0 +1,14 @@
+1 - User, Aluno e Professor
+
+Crie três classes:
+	•	User: nome e e-mail.
+	•	Aluno: herda de User, possui matrícula e notas por disciplina.
+	•	Professor: herda de User, tem departamento e pode atribuir nota a um Aluno.
+
+O professor deve poder avaliar alunos e o aluno deve poder exibir seu boletim com média das notas.
+
+--------------------------
+
+2 - Aplicação real da herança
+
+Pense em um cenário do mundo real onde a herança faz sentido (ex: transporte, pagamento, produto, notificação, biblioteca).
